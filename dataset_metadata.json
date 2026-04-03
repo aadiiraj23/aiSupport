@@ -1,0 +1,8 @@
+{
+  "total_examples": 26872,
+  "categories": 11,
+  "intents": 27,
+  "source": "Bitext Customer Support Dataset",
+  "avg_instruction_length": 46.88951324799047,
+  "avg_response_length": 636.5033864245311
+}
